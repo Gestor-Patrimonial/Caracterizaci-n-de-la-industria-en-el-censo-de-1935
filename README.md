@@ -1,1 +1,2 @@
 # Caracterizaci-n-de-la-industria-en-el-censo-de-1935
+Entre 1914 y 1930 no existe, salvo el censo de 1930, una indicación precisa sobre el desarrollo industrial en un período clave. Usar el censo de 1935 implica perder un punto singular de la curva, pero se lo emplea considerando que fue relevado tras una crisis profunda; así, la industria de 1935 se caracterizaría por sus rasgos formales y por su concentración funcional y geográfica.
